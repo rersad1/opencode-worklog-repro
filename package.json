@@ -1,0 +1,15 @@
+{
+  "name": "opencode-worklog",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "diff": "8.0.4"
+  }
+}

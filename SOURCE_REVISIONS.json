@@ -1,0 +1,34 @@
+{
+  "module": "826c656bdb6ca91dc01365d1a8caa7bb4db0e62b",
+  "pilot_module": "2342d396d25fcc31d9ce7a982ecc40fcd85fd511",
+  "pilot_artifacts": "c33963d3c26fe4dcb963d0c774e1eadd118f6b17",
+  "pilot_task": "71acddab7bf40720a6de7b8f4e3b89ea18a810ed",
+  "module_files": {
+    "index.js": "c50fc653dcd25879aa11bf8db7f50e6bf9efc316427347c342ea87c9075c44bd",
+    "cache-aware.js": "16ae02d9a19faa899582e0c2cfe43a56f291860012a0322ab8ce04e95eaa0845",
+    "journal.js": "afc61c7617f1113317b2f829ceefbc8e5e01f5e0f58581e81e5873e02281d51d",
+    "memory.js": "57da6fa712f937b9864932e6426679b5751964fb365dc6cfc193b1c584b3df95",
+    "payload.js": "df568144aaeb5bf73206dcbd55177b437644e9abd588e33efa9f92e6b9ebac97",
+    "context-builder.js": "9bbd39f3693643bc5ece48189d063407c40403905025f6e76d7474976f5ddd84",
+    "file-diff.js": "f93602e7b4b892b3936650cbcbc808b642603505d18ac3fd851bfb824372c479",
+    "experiment-profiles.js": "ca40d7a69be4cc80e28cae16cb138639a762fa3d3ffd8fc7efeb55ec437cb6ac",
+    "observations.js": "44ae477f13bdd7145c4706507c00873f07af87defbdf943fcaaea380511e97fe",
+    "shadow-context.js": "5254dc4a61ae7ebc07fd2a7d5d294f76d055614949d442c3ccecfa0707ce29fb",
+    "snapshot-cache.js": "a9f3e22e22a5c417980884ff1b2e578a10a68b8aeb592d59e9279d31591d0156",
+    "utility.js": "4134e0cd9937a70e30d4a00970947bfc939c21cfae0c7f7292fc5a16c6ef008e",
+    "package-lock.json": "5c5fe65061ac662656859d50744896fe96e32f6a0d73d69fb057fc547656f390",
+    "cache-aware.test.js": "e35c8bdab8ea4754c21fc707795d286785acdb6896272c66803ecb72eb06cf91",
+    "memory.test.js": "7b5d29d20b398dd4aeb00b1d5e21c40ed6e2c9f5b2c06e1413f89f4011f1815e",
+    "stage-1a.test.js": "7756e4ac956432ecefc89dafa28b56a508ceefbfe539f6006bda803db67a8c9d",
+    "stage-1b.test.js": "c8f67497623e5782a2c959deba81c407df3c432f003f57110a797bdf14aed7e6",
+    "replay-metrics.js": "1b460a07c594594b532e7a9d3dc545100710dfa6ec3518a862e924eb36d18370"
+  },
+  "pilot_overlay_files": {
+    "cache-aware.js": "0e0d707737aa6151a99c57a5988cf508ba3bc70a73e059315800f107d80a1f2b",
+    "context-builder.js": "63429752271b997aede9b4711f37c7ba4b464ebeff9c56ab3d052eedf5151eef",
+    "observations.js": "f22587b0fd22ede98203226e1815f6756ba9fc6c193e94bf493022c874a4dc7b",
+    "shadow-context.js": "554226e247143a19cc139c52c203740ffb2d42ad0a7878d2402601ee5136ae7c",
+    "utility.js": "1ac51748d61b7ad861e962361142cc300975f56f9ffe82512f71afa245da242a"
+  },
+  "package_manifest_notes": "Only the test script is exposed; omitted ancillary smoke/benchmark command and dependencies on files not published."
+}

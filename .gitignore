@@ -1,0 +1,7 @@
+node_modules/
+target/
+__pycache__/
+.env
+.env.*
+worklog/
+*.log

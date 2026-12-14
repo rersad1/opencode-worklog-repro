@@ -1,0 +1,33 @@
+diff --git a/src/main/java/demo/invoice/TaxPolicy.java b/src/main/java/demo/invoice/TaxPolicy.java
+index 5600462..d66e0b2 100644
+--- a/src/main/java/demo/invoice/TaxPolicy.java
++++ b/src/main/java/demo/invoice/TaxPolicy.java
+@@ -21,7 +21,7 @@ public final class TaxPolicy {
+         }
+         switch (category) {
+             case STANDARD:
+-                return percentage(grossCents, STANDARD_PERCENT);
++                return percentage(netCents, STANDARD_PERCENT);
+             case REDUCED:
+                 return percentage(netCents, REDUCED_PERCENT);
+             case EXEMPT:
+diff --git a/src/test/java/demo/invoice/InvoiceCalculatorTest.java b/src/test/java/demo/invoice/InvoiceCalculatorTest.java
+index 6f6ca25..062193a 100644
+--- a/src/test/java/demo/invoice/InvoiceCalculatorTest.java
++++ b/src/test/java/demo/invoice/InvoiceCalculatorTest.java
+@@ -43,6 +43,15 @@ public class InvoiceCalculatorTest {
+         assertEquals(11999, result.getTotalCents());
+     }
+ 
++    @Test public void standardRateAtThresholdIsTaxedAfterDiscount() {
++        InvoiceSummary result = calculate(line("standard", 1, 10000, TaxCategory.STANDARD));
++        assertEquals(10000, result.getGrossCents());
++        assertEquals(1000, result.getDiscountCents());
++        assertEquals(1800, result.getTaxCents());
++        assertEquals(10800, result.getTotalCents());
++        assertEquals(9000, result.getLines().get(0).getNetCents());
++    }
++
+     @Test public void reducedAndExemptLinesReceiveDiscountAtThreshold() {
+         InvoiceSummary result = calculate(
+                 line("reduced", 2, 4000, TaxCategory.REDUCED),

@@ -1,0 +1,24 @@
+{
+  "profile": "half-life-budgeted-v2",
+  "source_revision": "c33963d3c26fe4dcb963d0c774e1eadd118f6b17",
+  "source_kind": "Selected observations derived from the archived provider request bodies; not a replay trace",
+  "observations": [
+    {
+      "request": 4,
+      "file": "src/main/java/demo/invoice/InvoiceCalculator.java",
+      "content": "full",
+      "lines": [
+        1,
+        101
+      ]
+    },
+    {
+      "request": 5,
+      "file": "src/main/java/demo/invoice/InvoiceCalculator.java",
+      "content": "[worklog: omitted]"
+    }
+  ],
+  "read_calls_for_file_in_request_24_history": 18,
+  "completed_patch": false,
+  "step_limit": 24
+}
