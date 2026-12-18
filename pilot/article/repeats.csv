@@ -1,0 +1,3 @@
+mode,attempts,successful,mean_tokens,mean_usd,cache_share_pct
+off,3,3,159509,0.001593,91.6
+tail-event-full,3,3,183014,0.003540,72.0

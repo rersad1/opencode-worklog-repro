@@ -1,0 +1,4 @@
+profile,requests,canonical_bytes,remapped_ranges,union_saved_lines,reactivations,full_score_threshold,config_coverage,plugin_commit,fixture_commit
+off,14,540295,0,0,0,0.75,NA,49eccc1d6eb83bc50cc3309566e74874a8ecd1b3,8893ed72d56b74f6ee2dcb32f7c71a85527270f9
+tail-event-pinned-diff,14,491019,2,0,1,0.75,exact_only,49eccc1d6eb83bc50cc3309566e74874a8ecd1b3,8893ed72d56b74f6ee2dcb32f7c71a85527270f9
+tail-event-full,14,489118,2,20,1,0.75,interval_union,49eccc1d6eb83bc50cc3309566e74874a8ecd1b3,8893ed72d56b74f6ee2dcb32f7c71a85527270f9
